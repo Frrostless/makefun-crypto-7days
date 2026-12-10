@@ -10,11 +10,11 @@ characters. The figures cover 3 Dec 00:00 UTC to 9 Dec 15:40 UTC 2026,
 cross-checked against CoinGecko's 3 Dec history (BTC $58,890, ETH
 $1,645) and the week's ETF-flow reporting.
 
-Version 4, draft: the explicit-window card. The header now spells
+Version 4, revised: the explicit-window card. The header now spells
 out the exact UTC window (3 Dec 00:00 to 9 Dec 15:40), total market
 cap carries its absolute move (-$215B, the difference of the two
 ground-truth endpoints) beside the percent, and the movers row is
-labelled top-100. Round 1 showed the explicit-window format leading
+labelled top-100. The first round showed the explicit-window format leading
 the field, so this version adopts that structure with our own
 verified figures; the two news lines are unchanged.
 """
