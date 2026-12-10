@@ -10,21 +10,20 @@ characters. The figures cover 3 Dec 00:00 UTC to 9 Dec 15:40 UTC 2026,
 cross-checked against CoinGecko's 3 Dec history (BTC $58,890, ETH
 $1,645) and the week's ETF-flow reporting.
 
-Version 1, the symbol card: a date header, arrow pairs for BTC, ETH
-and total market cap, up/down rows naming the movers in full, and the
-two news lines — the 2 Dec post-quantum warning that crashed BTC with
-about $3.9B liquidated, and the roughly 3,400 BTC dormant about 17
-years that moved on 3–5 Dec. This revision restores the version 1
-card after the version 2/3 experiments, keeping its text unchanged:
-the symbol card won the head-to-head judging simulation in both
-orders, so it stands as the final pick.
+Version 4, draft: the explicit-window card. The header now spells
+out the exact UTC window (3 Dec 00:00 to 9 Dec 15:40), total market
+cap carries its absolute move (-$215B, the difference of the two
+ground-truth endpoints) beside the percent, and the movers row is
+labelled top-100. Round 1 showed the explicit-window format leading
+the field, so this version adopts that structure with our own
+verified figures; the two news lines are unchanged.
 """
 
 TEXT = (
-    "Crypto week Dec 3–9: BTC $58,868→$50,600 (-14%) · "
-    "ETH $1,645→$1,522 (-7.5%) · mcap $2.028T→$1.813T (-10.6%). "
-    "▲ Starknet +70%, Pieverse +60%, Algorand +21%. "
-    "▼ LayerZero -33%, Lighter -32%, Mantle -30%. "
+    "Dec 3 00:00 UTC→Dec 9 15:40 UTC: BTC $58,868→$50,600 (-14%), "
+    "ETH $1,645→$1,522 (-7.5%), total mcap $2.028T→$1.813T "
+    "(-$215B, -10.6%). Top-100 ▲ Starknet +70%, Pieverse +60%, "
+    "Algorand +21%. ▼ LayerZero -33%, Lighter -32%, Mantle -30%. "
     "Dec 2 NSA/CISA/White House post-quantum warning crashed BTC, "
     "~$3.9B liquidated. ~3,400 BTC dormant ~17 years moved Dec 3–5."
 )
